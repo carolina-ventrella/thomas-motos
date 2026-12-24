@@ -183,3 +183,44 @@ h1{font-size:16svh}
  .demo{top:auto;bottom:1svh;left:50%;transform:translateX(-50%);font-size:10px}
 }
 
+/* Fichas do estoque */
+.card .whats{letter-spacing:.06em;font-size:13px;min-height:46px}
+.card .whats svg{width:17px}
+dialog{width:min(1080px,95vw);max-height:92svh;overflow:hidden}
+#details{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start;max-height:92svh;overflow:auto;overscroll-behavior:contain}
+#details article{padding:36px 30px 30px;min-width:0}
+#details .tag{margin-right:40px}
+#details h3{line-height:1;overflow-wrap:anywhere}
+#details .price{margin:18px 0;color:var(--y)}
+#details .cta{width:100%;gap:12px}
+.photos{position:sticky;top:0;min-width:0;padding:18px;background:#101214}
+.gallery img{border-radius:6px;object-fit:contain;background:#090a0b;max-height:calc(92svh - 124px);touch-action:pan-y}
+.gallery output{position:absolute;bottom:10px;right:10px;padding:5px 10px;border-radius:12px;background:#000c;font-size:13px}
+.gallery button:hover{color:#111;background:var(--y)}
+.strip{position:relative;display:flex;gap:7px;overflow-x:auto;padding:10px 0;scrollbar-width:thin;scrollbar-color:#777 #111}
+.strip button{flex:none;border:2px solid transparent;border-radius:4px;overflow:hidden;opacity:.64}
+.strip button[aria-pressed=true]{border-color:var(--y);opacity:1}
+.strip img{display:block;width:74px;height:55px;object-fit:cover}
+.version{color:#ccc;font-size:14px}
+.version em{display:inline-block;margin-left:6px;padding:3px 7px;background:#ffeb0020;color:var(--y);font-style:normal;border-radius:4px}
+#details dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 10px;padding:16px 0;border-block:1px solid #ffffff26;margin-bottom:20px}
+#details dt{color:#bbb;font-size:13px}
+#details dd{margin:5px 0 0;font-weight:bold;font-size:15px}
+#details h4{margin:22px 0 10px;font-size:18px}
+#details ul{padding-left:18px;line-height:1.65;margin:0}
+#details li::marker{color:var(--y)}
+#details p,#details ul,.actions{font-size:14px;color:#ccc}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.actions a:hover,.original:hover{color:var(--y)}
+@media(max-width:940px){
+ #details dl{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+ #details{grid-template-columns:minmax(0,1fr)}
+ #details article{padding:20px}
+ .photos{position:static;padding:0 0 0}
+ .strip{margin:0 10px}
+ .strip img{width:58px;height:44px}
+ .gallery img{max-height:42svh}
+ .gallery button,.close{width:38px;height:38px}
+}
