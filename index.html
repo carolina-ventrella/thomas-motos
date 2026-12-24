@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Motos | Botucatu e Bauru</title>
+<link rel="preload" href="assets/display.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="light" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 1 0 0 0 0 .95 0 -1 0 0 1 0 0 0 1 0"/></filter>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3.5 17A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8 6.6q1-.5 1.4.3l1.1 2.5q.2.5-1 1.6 1 2.2 3.9 3.6l1.2-1.4q.3-.2.8 0l2.4 1.2q.8.6-.4 2.2C14 20 4 10.5 8 6.6"/></symbol>
+</defs></svg>
+<header>
+<a href="#inicio" class="logo"><img src="assets/logo.png" alt="Thomas Motos"></a>
+<nav><a href="#inicio">Início</a><a href="#estoque">Estoque</a><a href="#venda">Venda sua moto</a><a href="#financiamento">Financiamento</a><a href="#lojas">Nossas lojas</a></nav>
+<a class="whats" href="https://wa.me/5514996891134" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> WhatsApp</a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+</header>
+<main>
+<section id="inicio">
+<div class="stage">
+<div id="scenes"></div>
+<div id="copy"></div>
+<div class="controls">
+<div class="pager"><button class="circle back" aria-label="Modelo anterior"><svg><use href="#arrow"/></svg></button><button class="circle next" aria-label="Próximo modelo"><svg><use href="#arrow"/></svg></button>
+<b id="number">01</b><div class="line"><i></i></div><span>03</span></div>
+<button id="scroll"><span class="mouse"></span>Role para explorar</button>
+<button id="play"><span class="circle">▶</span><span id="label">Ver filme</span></button>
+</div>
+</div>
+</section>
+<section id="estoque" class="block">
+<div class="tag">Thomas Motos</div><h2>Estoque</h2>
+<div class="filters"><input type="search" id="search" placeholder="Buscar modelo ou marca" aria-label="Buscar modelo ou marca"><select id="brand" aria-label="Marca"><option value="">Todas as marcas</option></select><select id="sort" aria-label="Ordenação"><option value="">Destaques</option><option value="1">Menor preço</option><option value="-1">Maior preço</option></select></div>
+<p id="count" aria-live="polite"></p><div id="grid"></div><button id="more" class="cta">Ver mais veículos</button>
+</section>
+<section class="services">
+<article id="venda"><div class="tag">Avaliação</div><h2>Venda sua moto</h2><p>Conte como está sua moto e envie fotos para a equipe da Thomas.</p><a class="cta" href="https://thomasmotos.com.br/VendaSeuVeiculo" target="_blank" rel="noopener">Solicitar avaliação ↗</a></article>
+<article id="financiamento"><div class="tag">Crédito</div><h2>Financiamento</h2><p>Preencha a ficha da loja para consultar as condições de pagamento.</p><a class="cta" href="https://thomasmotos.com.br/Financiamento" target="_blank" rel="noopener">Abrir ficha ↗</a></article>
+</section>
+<section class="block" id="lojas"><div class="tag">Há mais de 20 anos</div><h2>Nossas lojas</h2>
+<div id="addresses"></div>
+<footer><a href="tel:+551438132186">(14) 3813-2186</a><a href="https://instagram.com/thomasmotos">Instagram ↗</a><a href="https://thomasmotos.com.br/Empresa">Quem somos</a><a href="https://thomasmotos.com.br/Contato">Contato</a><a href="https://thomasmotos.com.br/PoliticaPrivacidade">Privacidade</a></footer></section>
+</main>
+<dialog><button class="close circle" aria-label="Fechar">×</button><div id="details"></div></dialog>
+<script src="catalog.js"></script><script src="app.js"></script>
+</body></html>
