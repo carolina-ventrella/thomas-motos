@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thomas Motos | Botucatu e Bauru</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demonstração da vitrine Thomas Motos em Botucatu e Bauru. Explore modelos, consulte preços e fale com a equipe pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Thomas Motos | Vitrine de demonstração">
+<meta property="og:description" content="Conheça motos em Botucatu e Bauru. Proposta de demonstração, não é o site oficial.">
+<meta property="og:url" content="https://carolina-ventrella.github.io/thomas-motos/">
+<meta property="og:image" content="https://carolina-ventrella.github.io/thomas-motos/assets/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Suzuki GSX-8R azul em uma cena de estúdio">
+<link rel="preload" href="assets/hero.webp" as="image">
 <link rel="preload" href="assets/display.ttf" as="font" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,13 +27,15 @@
 <header>
 <a href="#inicio" class="logo"><img src="assets/logo.png" alt="Thomas Motos"></a>
 <nav><a href="#inicio">Início</a><a href="#estoque">Estoque</a><a href="#venda">Venda sua moto</a><a href="#financiamento">Financiamento</a><a href="#lojas">Nossas lojas</a></nav>
-<a class="whats" href="https://wa.me/5514996891134" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> WhatsApp</a>
+<a class="cta shortcut" href="#estoque">Ver estoque</a>
+<a class="whats" aria-label="WhatsApp" href="https://wa.me/5514996891134" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
 <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
 </header>
 <main>
 <section id="inicio">
 <div class="stage">
 <div id="scenes"></div>
+<aside class="demo">Proposta de demonstração, não é o site oficial.</aside>
 <div id="copy"></div>
 <div class="controls">
 <div class="pager"><button class="circle back" aria-label="Modelo anterior"><svg><use href="#arrow"/></svg></button><button class="circle next" aria-label="Próximo modelo"><svg><use href="#arrow"/></svg></button>
@@ -33,17 +47,35 @@
 </section>
 <section id="estoque" class="block">
 <div class="tag">Thomas Motos</div><h2>Estoque</h2>
+<p>Estoque de demonstração. Confirme preços e disponibilidade com a loja.</p>
 <div class="filters"><input type="search" id="search" placeholder="Buscar modelo ou marca" aria-label="Buscar modelo ou marca"><select id="brand" aria-label="Marca"><option value="">Todas as marcas</option></select><select id="sort" aria-label="Ordenação"><option value="">Destaques</option><option value="1">Menor preço</option><option value="-1">Maior preço</option></select></div>
 <p id="count" aria-live="polite"></p><div id="grid"></div><button id="more" class="cta">Ver mais veículos</button>
 </section>
 <section class="services">
-<article id="venda"><div class="tag">Avaliação</div><h2>Venda sua moto</h2><p>Conte como está sua moto e envie fotos para a equipe da Thomas.</p><a class="cta" href="https://thomasmotos.com.br/VendaSeuVeiculo" target="_blank" rel="noopener">Solicitar avaliação ↗</a></article>
-<article id="financiamento"><div class="tag">Crédito</div><h2>Financiamento</h2><p>Preencha a ficha da loja para consultar as condições de pagamento.</p><a class="cta" href="https://thomasmotos.com.br/Financiamento" target="_blank" rel="noopener">Abrir ficha ↗</a></article>
+<article id="venda"><div class="tag">Avaliação</div><h2>Venda sua moto</h2>
+<form id="evaluation">
+<label>Nome<input required name="nome" autocomplete="name" maxlength="80" pattern=".*\S.*"></label>
+<label>Modelo<input required name="modelo" maxlength="100" pattern=".*\S.*"></label>
+<label>Ano<input required name="ano" inputmode="numeric" maxlength="4" pattern="[12][0-9]{3}" title="Use quatro dígitos"></label>
+<label>Quilometragem (km)<input required name="km" inputmode="numeric" pattern="[0-9]{1,7}|[0-9]{1,3}(\.[0-9]{3}){1,2}" title="Informe a quilometragem em números"></label>
+<label>Estado de conservação<input required name="estado" maxlength="200" pattern=".*\S.*" placeholder="Descreva o estado da moto"></label>
+<p>Revise a mensagem e anexe as fotos da moto na conversa do WhatsApp antes de enviar.</p>
+<button class="cta" type="submit">Abrir WhatsApp <svg><use href="#wa"/></svg></button>
+</form></article>
+<article id="financiamento"><div class="tag">Crédito</div><h2>Financiamento</h2><p>Consulte as condições de pagamento. A ficha abre em outra aba, no site oficial da Thomas Motos.</p><a class="cta" href="https://thomasmotos.com.br/Financiamento" target="_blank" rel="noopener">Abrir ficha oficial ↗</a></article>
 </section>
 <section class="block" id="lojas"><div class="tag">Há mais de 20 anos</div><h2>Nossas lojas</h2>
-<div id="addresses"></div>
+<div id="addresses">
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Curuzu+1666+Botucatu+SP" target="_blank" rel="noopener"><b>Botucatu · Centro ↗</b><p>Rua Curuzu, nº 1666<br>Centro, Botucatu – SP</p></a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Av+Dep+Dante+Delmanto+1561+Botucatu+SP" target="_blank" rel="noopener"><b>Botucatu · Loja 1 ↗</b><p>Av. Dep. Dante Delmanto, 1561<br>Vila Paulista, Botucatu – SP</p></a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Av+Nações+Unidas+1488+Bauru+SP" target="_blank" rel="noopener"><b>Bauru ↗</b><p>Av. Nações Unidas, 1488<br>Vila Antônio, Bauru – SP</p></a>
+</div>
+<div class="contact">
+<div><strong>Fale com a equipe</strong><p><a href="tel:+551438132186">Telefone (14) 3813-2186</a><br><a href="https://wa.me/5514996891134">WhatsApp (14) 99689-1134</a></p></div>
+<div><strong>Horário de atendimento</strong><p>Segunda a sexta, das 8h às 18h<br>Sábado, das 8h às 13h<br>Domingo, fechado</p></div>
+</div>
 <footer><a href="tel:+551438132186">(14) 3813-2186</a><a href="https://instagram.com/thomasmotos">Instagram ↗</a><a href="https://thomasmotos.com.br/Empresa">Quem somos</a><a href="https://thomasmotos.com.br/Contato">Contato</a><a href="https://thomasmotos.com.br/PoliticaPrivacidade">Privacidade</a></footer></section>
 </main>
 <dialog><button class="close circle" aria-label="Fechar">×</button><div id="details"></div></dialog>
-<script src="catalog.js"></script><script src="app.js"></script>
+<script src="catalog.js"></script><script src="app.js"></script><script src="film.js" defer></script>
 </body></html>

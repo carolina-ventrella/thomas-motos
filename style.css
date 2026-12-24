@@ -149,3 +149,37 @@ h1{font-size:16svh}
 .controls{bottom:2svh}
 }
 
+.shortcut{display:none}
+.demo{position:absolute;top:calc(clamp(76px,12svh,116px) + 10px);left:var(--pad);font-size:12px;color:#c0c2c4;text-shadow:0 1px 4px #000}
+.card button{text-align:left;font-weight:bold}
+.card{cursor:pointer}
+.card button:focus-visible{outline:3px solid var(--y);outline-offset:-4px}
+.card .whats{position:relative;width:calc(100% - 40px);margin-top:8px;padding:11px}
+.contact,#evaluation{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.contact{padding-bottom:26px}
+.contact a:hover{color:var(--y)}
+#evaluation label{display:grid;gap:8px;font-size:14px}
+#evaluation input{width:100%;font-size:16px}
+#evaluation label:last-of-type,#evaluation p,#evaluation button{grid-column:1/-1}
+#evaluation p{margin:0;font-size:15px}
+@media(max-width:1000px){
+ header .shortcut{display:flex;margin-left:auto;font-size:14px;padding:12px 16px;white-space:nowrap}
+ header .whats{margin-left:12px}
+}
+@media(max-aspect-ratio:1/1){
+ .demo{top:calc(max(60px,9svh) + 5px);font-size:11px}
+}
+@media(max-width:700px){
+ header .whats span{display:none}
+ header .whats{padding:8px;margin-left:9px}
+ header .shortcut{padding:12px;font-size:13px}
+ header .logo{width:min(28vw,116px)}
+ #menu{margin-left:10px}
+ .contact{grid-template-columns:1fr}
+ #evaluation{gap:14px 10px}
+ #evaluation input{padding:12px 9px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ .demo{top:auto;bottom:1svh;left:50%;transform:translateX(-50%);font-size:10px}
+}
+
